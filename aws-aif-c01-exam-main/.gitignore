@@ -1,0 +1,12 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Test artifacts
+test-screenshot-*.png
+__pycache__/
+*.pyc
+
+# Editor
+.vscode/
+.idea/

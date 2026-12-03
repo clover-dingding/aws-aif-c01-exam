@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AIF-C01 AWS Certified AI Practitioner 题库</title>
+  <meta name="description" content="AWS Certified AI Practitioner (AIF-C01) exam practice - 452 questions bilingual">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+</head>
+<body>
+  <div class="app">
+    <!-- 侧边栏 -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <h1>🤖 AIF-C01</h1>
+        <div class="subtitle">AWS Certified AI Practitioner</div>
+      </div>
+
+      <!-- 进度统计 -->
+      <div class="progress-stats">
+        <div class="stat-row">
+          <span class="label" data-i18n="progress">进度</span>
+          <span class="value"><span id="stat-answered">0</span> / <span id="stat-total">452</span></span>
+        </div>
+        <div class="stat-row">
+          <span class="label" data-i18n="correctRate">正确率</span>
+          <span class="value" id="stat-rate">0%</span>
+        </div>
+        <div class="stat-row">
+          <span class="label" data-i18n="favorites">收藏</span>
+          <span class="value" id="stat-fav">0</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-bar-fill" id="progress-fill" style="width:0%"></div>
+        </div>
+      </div>
+
+      <!-- 筛选 -->
+      <div class="filter-section">
+        <button class="filter-btn active" id="filter-all" data-i18n="showAll">显示全部</button>
+        <button class="filter-btn" id="filter-fav" data-i18n="showFav">只看收藏</button>
+        <button class="filter-btn" id="filter-wrong" data-i18n="showWrong">只看错题</button>
+      </div>
+
+      <!-- 题号导航 -->
+      <div class="question-nav">
+        <div class="nav-title" data-i18n="questionNav">题号导航</div>
+        <div class="nav-grid" id="nav-grid"></div>
+      </div>
+    </aside>
+
+    <!-- 主区域 -->
+    <div class="main">
+      <!-- 顶栏 -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="mobile-menu-btn" id="menu-btn">☰</button>
+          <div class="question-counter">
+            <strong id="current-num">1</strong>
+            <span data-i18n="of"> / </span>
+            <span id="total-num">452</span>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <div class="lang-toggle">
+            <button class="lang-btn active" data-lang="zh">中文</button>
+            <button class="lang-btn" data-lang="en">EN</button>
+          </div>
+          <button class="fav-btn" id="fav-btn">☆ <span data-i18n="favorite">收藏</span></button>
+        </div>
+      </header>
+
+      <!-- 内容区 -->
+      <main class="content">
+        <div class="question-card" id="question-card">
+          <div class="question-meta" id="question-meta"></div>
+          <div class="question-text" id="question-text"></div>
+          <div class="options" id="options"></div>
+          <div class="actions">
+            <button class="btn btn-primary" id="submit-btn" data-i18n="submit">提交答案</button>
+            <button class="btn btn-secondary" id="reset-btn" data-i18n="reset">重置</button>
+          </div>
+          <div class="explanation" id="explanation">
+            <div class="explanation-title">
+              <span>📋</span>
+              <span data-i18n="analysis">答案解析</span>
+            </div>
+            <div class="explanation-answer" id="explanation-answer"></div>
+            <div class="explanation-text" id="explanation-text"></div>
+          </div>
+        </div>
+
+        <!-- 上下题导航 -->
+        <div class="nav-buttons">
+          <button class="nav-arrow" id="prev-btn">← <span data-i18n="prev">上一题</span></button>
+          <span class="keyboard-hint" data-i18n="keyboardHint">⌨ 使用 ← → 键切换题目</span>
+          <button class="nav-arrow" id="next-btn"><span data-i18n="next">下一题</span> →</button>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/keyboard.js"></script>
+</body>
+</html>
